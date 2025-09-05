@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NextGen Workday Learning</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-10 text-center">
+    <h1 class="text-4xl font-extrabold">NextGen Workday Learning</h1>
+    <p class="mt-2 text-lg">Master Workday, Shape Your Future.</p>
+    <p class="mt-4 bg-yellow-300 text-black px-4 py-2 inline-block font-bold rounded-lg">
+      Training conducted in English & Tamil (தமிழ்)
+    </p>
+  </header>
+
+  <!-- Courses Section -->
+  <section class="max-w-6xl mx-auto py-12 px-4">
+    <h2 class="text-3xl font-bold text-center mb-8">Our Courses</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- Core HCM -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Workday Core HCM</h3>
+        <p class="text-gray-700 mb-2">Comprehensive HCM foundation training.</p>
+        <p class="font-bold text-blue-600 mb-4">₹29,999</p>
+        <button onclick="toggleSyllabus('hcm')" 
+                class="bg-blue-500 text-white px-4 py-2 rounded-lg">View Syllabus</button>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg ml-2 inline-block">Enroll</button>
+        <div id="hcm" class="hidden mt-4 text-sm text-gray-700 space-y-2">
+          <p><b>Module 1:</b> Core Concepts and Navigation Basics</p>
+          <ul class="list-disc ml-6">
+            <li>Overview</li><li>Core Concepts</li><li>Business Objects</li>
+            <li>Basic Navigations</li><li>Additional Navigations</li>
+          </ul>
+          <p><b>Module 2:</b> Organization Setup</p>
+          <p><b>Module 3:</b> Staffing Models</p>
+          <p><b>Module 4:</b> Jobs and Positions</p>
+          <p><b>Module 5:</b> Compensation</p>
+          <p><b>Module 6:</b> Config Security & Business Process Security</p>
+          <p><b>Module 7:</b> Business Process Config and Transactions</p>
+        </div>
+      </div>
+
+      <!-- Recruitment -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Workday Recruitment</h3>
+        <p class="text-gray-700 mb-2">End-to-end recruitment process training.</p>
+        <p class="font-bold text-blue-600 mb-4">₹19,999</p>
+        <button onclick="toggleSyllabus('recruit')" 
+                class="bg-blue-500 text-white px-4 py-2 rounded-lg">View Syllabus</button>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg ml-2 inline-block">Enroll</button>
+        <div id="recruit" class="hidden mt-4 text-sm text-gray-700 space-y-2">
+          <p><b>Module 1:</b> Core Concepts & Navigation Basics</p>
+          <p><b>Module 2:</b> Recruitment Overview (Career Site, Job Posting, Candidate Workflow)</p>
+          <p><b>Module 3:</b> Business Process Config & Transactions</p>
+          <p><b>Module 4:</b> Security Config for Recruitment</p>
+        </div>
+      </div>
+
+      <!-- Security -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Workday Security</h3>
+        <p class="text-gray-700 mb-2">Deep dive into security configuration.</p>
+        <p class="font-bold text-blue-600 mb-4">₹14,999</p>
+        <button onclick="toggleSyllabus('security')" 
+                class="bg-blue-500 text-white px-4 py-2 rounded-lg">View Syllabus</button>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg ml-2 inline-block">Enroll</button>
+        <div id="security" class="hidden mt-4 text-sm text-gray-700 space-y-2">
+          <p><b>Module 1:</b> Intro to Workday Security</p>
+          <p><b>Module 2:</b> Security Groups</p>
+          <p><b>Module 3:</b> Domain Security Policies</p>
+          <p><b>Module 4:</b> Business Process Security Policies</p>
+          <p><b>Module 5:</b> Security Administration</p>
+          <p><b>Module 6:</b> Advanced Security Concepts</p>
+          <p><b>Module 7:</b> Real-Time Hands-On</p>
+        </div>
+      </div>
+
+      <!-- Payroll -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Workday Payroll (US)</h3>
+        <p class="text-gray-700 mb-2">Payroll configuration & processing in Workday.</p>
+        <p class="font-bold text-blue-600 mb-4">₹39,999</p>
+        <button onclick="toggleSyllabus('payroll')" 
+                class="bg-blue-500 text-white px-4 py-2 rounded-lg">View Syllabus</button>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg ml-2 inline-block">Enroll</button>
+        <div id="payroll" class="hidden mt-4 text-sm text-gray-700 space-y-2">
+          <p><b>Module 1:</b> Payroll Fundamentals</p>
+          <p><b>Module 2:</b> Earnings & Deductions</p>
+          <p><b>Module 3:</b> Payroll Processing</p>
+          <p><b>Module 4:</b> Retro & Off-Cycle Payments</p>
+          <p><b>Module 5:</b> Year-End Processing</p>
+        </div>
+      </div>
+
+      <!-- Reporting -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Workday Reporting</h3>
+        <p class="text-gray-700 mb-2">Build custom reports & analytics.</p>
+        <p class="font-bold text-blue-600 mb-4">₹25,999</p>
+        <button onclick="toggleSyllabus('reporting')" 
+                class="bg-blue-500 text-white px-4 py-2 rounded-lg">View Syllabus</button>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg ml-2 inline-block">Enroll</button>
+        <div id="reporting" class="hidden mt-4 text-sm text-gray-700 space-y-2">
+          <p><b>Module 1:</b> Reporting Basics</p>
+          <p><b>Module 2:</b> Advanced Reports</p>
+          <p><b>Module 3:</b> Calculated Fields</p>
+          <p><b>Module 4:</b> Report-Based Integrations</p>
+        </div>
+      </div>
+
+      <!-- Interview Prep -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Interview Prep</h3>
+        <p class="text-gray-700 mb-2">Real-time mock interviews (Tech + Manager rounds).</p>
+        <p class="font-bold text-blue-600 mb-4">₹9,999</p>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg inline-block">Enroll</button>
+      </div>
+
+      <!-- Certification Guidance -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Certification Guidance</h3>
+        <p class="text-gray-700 mb-2">How to get certified via partner & non-partner companies.</p>
+        <p class="font-bold text-blue-600 mb-4">₹999</p>
+        <button onclick="showContact()" 
+                class="bg-green-500 text-white px-4 py-2 rounded-lg inline-block">Enroll</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Trainer Section -->
+  <section class="bg-indigo-100 py-12 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Meet Your Trainer</h2>
+      <p class="text-lg mb-4 leading-relaxed">
+        I am a <span class="font-bold">Workday Certified Consultant</span> with over 
+        <span class="font-bold">7+ years of real-time, hands-on experience</span> across multiple Workday modules, 
+        including <b>Core HCM, Security, Payroll (US), Reporting, Recruiting, and Integrations</b>.
+      </p>
+      <p class="text-lg mb-4 leading-relaxed">
+        Having worked on several <b>end-to-end implementations, support projects, and optimization initiatives</b>, 
+        I bring practical knowledge directly from real-world Workday environments. My approach blends theory with 
+        hands-on exercises, case studies, and real-time scenarios that prepare you not just to learn, but to succeed 
+        in your Workday career.
+      </p>
+      <p class="text-lg mb-4 leading-relaxed">
+        I have successfully <b>trained and mentored 200+ students</b>, many of whom are now placed in top MNCs across the globe. 
+        My sessions stand out because I provide guidance in <b>both English and Tamil (தமிழ்)</b>, ensuring concepts are clear 
+        and accessible to every learner.
+      </p>
+      <p class="text-lg mb-4 leading-relaxed">
+        Beyond training, I also help students with <b>Interview Preparation</b> and <b>Certification Guidance</b>, 
+        giving you the confidence to clear both technical and managerial rounds and achieve your Workday certification goals.
+      </p>
+      <p class="mt-6 font-bold text-lg">
+        📧 Email: nextgenworkday@gmail.com | 📱 Phone: +91 90423 09630
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p>&copy; 2025 NextGen Workday Learning. All rights reserved.</p>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div id="contactModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-xl p-6 max-w-sm text-center relative">
+      <h3 class="text-xl font-bold mb-4">Contact to Enroll</h3>
+      <p class="mb-2">📧 Email: <a href="mailto:nextgenworkday@gmail.com" class="text-blue-600 underline">nextgenworkday@gmail.com</a></p>
+      <p class="mb-4">📱 Phone: <a href="tel:+919042309630" class="text-blue-600 underline">+91 90423 09630</a></p>
+      <button onclick="closeContact()" 
+              class="bg-blue-500 text-white px-4 py-2 rounded-lg mt-2">Close</button>
+    </div>
+  </div>
+
+  <!-- Accordion & Modal Script -->
+  <script>
+    function toggleSyllabus(id) {
+      const el = document.getElementById(id);
+      el.classList.toggle('hidden');
+    }
+
+    function showContact() {
+      document.getElementById('contactModal').classList.remove('hidden');
+      document.getElementById('contactModal').classList.add('flex');
+    }
+
+    function closeContact() {
+      document.getElementById('contactModal').classList.add('hidden');
+      document.getElementById('contactModal').classList.remove('flex');
+    }
+  </script>
+
+</body>
+</html>
